@@ -18,7 +18,7 @@ Step | Analysis | Software | Time
 -- | -- | -- | --
 1 | Quality Assessment | FastQC | UPPMAX(30 minutes)
 2 | Trimming | Trimmomatic | ~ 3 - 4 hours ( 2 cores)
-3 | Assembly | Canu / PacBio | Few days to a week (3 cores)
+3 | Assembly | Megahit | Few days to a week (3 cores)
 4 | Binning | Metabat | 30 minutes(3 cores)
 5 | Evaluation of bins | CheckM | ~2 -3 hours(2 cores)
 6 | Annotation | Prokka | ~ 1 hour(2 cores)
