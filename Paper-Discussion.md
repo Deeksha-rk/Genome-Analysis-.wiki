@@ -1,14 +1,14 @@
-## **INTRODUCTION:**
+# **INTRODUCTION:**
 The paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone” analyses the metabolic activities of the uncultivated bacterioplankton lineages in the northern Gulf of Mexico, specifically which are in the hypoxic regions also known as the " Dead Zones" .This studies shows that microbial communities inhabiting in these regions help in biochemical cycling.
 
-# **SIGNIFICANCE:**
+## **SIGNIFICANCE:**
 To understand the roles of these uncultivated bacterioplankton lineages is very important for elucidating the biochemical process in the hypoxic regions , the results from these studies could contribute to the knowledge of microbial ecology, biogeochemistry etc in the marine environment which can be impacted by the antrhopogenic(environmental changes caused by people) activities.
 
 The research focuses on identifying the metabolic pathways and enzymatic activities associated with this particular lineage.
 
 
 
-**DATA PREPROCESSING:**
+### **DATA PREPROCESSING:**
 The first step in any analysis is understanding the quality of the data, here the raw sequencing reads were subjected to quality control to remove the low quality reads, adapter sequences and artifacts.
 QC begins with assesing the raw sequins which are generated using ILLUMINA .Here FastQC is used as software tool to get a detailed report on per-base sequence quality , GC content and adapter contamination.
 
@@ -47,7 +47,7 @@ _6 .What can generate the “fails” in FastQC that you observe in your data? C
 Fails can be caused due to low- quality bases which can be a result from sequencing errors, poor sample or due to overrepresented sequences such as adapter sequences, PCR primers etc.One more reason can be because of high levels of repeated sequences.
 
 
-_READS PREPROCESSING: _
+### _READS PREPROCESSING: _
 
 7. How many reads have been discarded after trimming?
 8. How can this affect your future analyses and results?
@@ -60,7 +60,7 @@ parameters, and why?
 This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.
 
 
-_GENOME AND METAGENOME ASSEMBLY_
+### _GENOME AND METAGENOME ASSEMBLY_
 
 11. What does it mean to assemble genomic reads and what should the output be?
 
@@ -99,7 +99,7 @@ _20. Would you expect to see other letters than A, T, G, C in the DNA sequence o
 It might contain other letters such as N ( ambiguous base) which represents regions where the base cannot be confidently determined due to sequencing errors or gaps in the assembly.Other non-standard letters may indicate sequencing artifacts or contaminants.
 
 
-ASSEMBLY EVALUATION: 
+### ASSEMBLY EVALUATION: 
 
 _21. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three._
 
@@ -112,7 +112,7 @@ have caused the differences?
 23. Why do you think your assembly is better/worse than the public one?
 
 
-BINNING : 
+### BINNING : 
 
 _24. Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they?_
 
@@ -125,7 +125,7 @@ a. Do the numbers add up?
 b. Is this expected? What does it mean?
 
 
-BINNING EVALUATION : 
+### BINNING EVALUATION : 
 
 26. How does CheckM estimate the completeness of your genomes? And the contamination values?** Do you think this reflects the actual completeness and contamination of your genomes?**
 
@@ -139,7 +139,7 @@ _28. Is it useful to have a rough ID of your assembled genome? Why?_
 
 Yes ,it is useful because it helps in understanding the microbial ecosystem functions and predicting the metabolic potential.This also facilitates the downstream analyses such as pathway reconstruction , gene annotation etc.
 
-ANNOTATION : 
+### ANNOTATION : 
 
 _29. What is the difference between structural and functional annotation?_
 
@@ -164,7 +164,7 @@ Presence of more number of these proteins indicate gaps in understanding gene fu
 34.How can you evaluate the quality of the obtained functional annotation?
 
 
-HOMOLOGY SEARCH:
+### HOMOLOGY SEARCH:
 
 35. What available variants of Blast+ are out there and what type of query/database do they use?
 blastp - used for nucleotide nucleotide searches,blastn - used for protein-protein searches,blastx- used for nucleotide-protein searches,tblastn- used for protein-nucleotide searches ,tblastx - used 
@@ -174,14 +174,14 @@ blastp - used for nucleotide nucleotide searches,blastn - used for protein-prote
 size? Do we expect low or high values of e-values and bitscores for the best
 blast matches?
 
-PHYLOGENETIC PLACEMENT: 
+### PHYLOGENETIC PLACEMENT: 
 
 38. How precise are the taxonomic IDs you got?
 a. How could you improve them?
 b. What are the implications of erroneous IDs to the analyses?
 
 
-MAPPING : 
+### MAPPING : 
 
 39. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?
 
@@ -204,7 +204,7 @@ The genes which are not aligned is influenced by the type of sequencing data bei
 44. Do you see big differences between replicates?
 
 
-READ COUNTING : 
+### READ COUNTING : 
 
 49. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
