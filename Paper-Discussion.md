@@ -114,3 +114,101 @@ have caused the differences?
 
 BINNING : 
 
+_24. Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they?_
+
+The bins which are generated using Metabat represent groups of contigs that are derived from the same microbial species or genomic fragment within a sample.This uses a clustering algorithm that integrates contig coverage information and tetra nucleotide frequency to group contigs into bins.The binning approach allows for the separation and identification of individual microbial genomes.
+
+25. Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
+a. Do the numbers add up?
+
+
+b. Is this expected? What does it mean?
+
+
+BINNING EVALUATION : 
+
+26. How does CheckM estimate the completeness of your genomes? And the contamination values?** Do you think this reflects the actual completeness and contamination of your genomes?**
+
+CheckM estimates the completeness of this genome by identifying the presence of conserved single copy marker genes that are present in all bacterial and archaeal genomes.Contamination is detected by assessing the presence of duplicated marker genes that are split across multiple contigs.
+
+_27. What is the difference between the estimates of “contamination” and “heterogeneity”?_
+
+Contamination refers to the presence of foreign DNA from other microbial genomes in the assembled genome while on the other hand heterogeneity refers to the presence of genetic variation with a population or microbial community.
+
+_28. Is it useful to have a rough ID of your assembled genome? Why?_
+
+Yes ,it is useful because it helps in understanding the microbial ecosystem functions and predicting the metabolic potential.This also facilitates the downstream analyses such as pathway reconstruction , gene annotation etc.
+
+ANNOTATION : 
+
+_29. What is the difference between structural and functional annotation?_
+
+Structural annotation involves identification and predicting genomic features such as genes,CDS,non-coding RNA and repetitive sequences within a genome.
+Functional Annotation aims to infer biological significance and potential roles of genes ,proteins and other genomic elements by comparing them to known databases.
+
+_30. What types of features are detected by the software? Would you trust the prediction of some features over others and why?_
+
+Software can detect CDS ,non coding RNA, regulatory elements and other structural elements(introns and exons), i would trust few features such as well-conserved protein coding genes, features like non coding regulatory elements may need a few experimental validation.
+
+31. How many features of each kind are detected in your contigs? Do you detect
+the same number of features as the authors? How do they differ?
+
+_32.Why is it more difficult to do the functional annotation in eukaryotic genomes?_
+
+Few factors are responsible for this such as larger genome size,complex gene structure(introns, exons, alternative splicing) and genomic variability.
+
+33. How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
+
+Presence of more number of these proteins indicate gaps in understanding gene function or presence of novel genes with uncharacterised roles.To tackle this problem we can do experimental validation,comparitive genomics, functional assays.
+
+34.How can you evaluate the quality of the obtained functional annotation?
+
+
+HOMOLOGY SEARCH:
+
+35. What available variants of Blast+ are out there and what type of query/database do they use?
+blastp - used for nucleotide nucleotide searches,blastn - used for protein-protein searches,blastx- used for nucleotide-protein searches,tblastn- used for protein-nucleotide searches ,tblastx - used 
+
+36. How relevant is the output format that you choose?
+37. What is the e-value and the bitscore? How do they relate to your database’s
+size? Do we expect low or high values of e-values and bitscores for the best
+blast matches?
+
+PHYLOGENETIC PLACEMENT: 
+
+38. How precise are the taxonomic IDs you got?
+a. How could you improve them?
+b. What are the implications of erroneous IDs to the analyses?
+
+
+MAPPING : 
+
+39. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?
+
+SAM files are test-based files used to store sequence alignment information , such as alignment positions of sequencing reads to a reference genome, they have detailed record of reads, ID,alignment position, mapping quality etc.
+BAM files are advantageous than SAM files because they reduce the storage and improve computational efficiency.BAM files are made for large-scale sequence alignment task such as mapping, variant calling and transcriptome analysis.
+
+40. What percentage of your reads map back to your contigs? Why do you think that is?
+
+41. What can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+
+It can be caused due to sequencing errors - base substitution ,insertions ,deletions.Alternative splicing.
+
+42.Why can there be reads that don’t align to genes? How does that relate to the type of sequencing data you are mapping?
+
+They might not align due to presence of adapter sequences,PCR duplicates or low-quality reads that fail quality control filters.
+The genes which are not aligned is influenced by the type of sequencing data being mapped such as RNA-seq,DNA -seq or other sequencing application which may target different genomic features and regions of interest.
+
+43. What do you interpret from your read coverage differences across the genome?
+
+44. Do you see big differences between replicates?
+
+
+READ COUNTING : 
+
+49. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
+
+Metagenomics project often involve the analysis of complex microbial communities with high diversity and limited sample sizes.The data may not offer enough statistical power for robust differential expression analysis for reasons like high diversity ,low abundance and technical variation.
+
+50.What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?
+
