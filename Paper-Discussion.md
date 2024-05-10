@@ -85,9 +85,10 @@ _17.Some assemblers can include a read-correction step before doing the assembly
 
 It helps to identify and correct errors in sequencing reads before assembly, this improves accuracy.
 
-_18. Do you expect the same result between different assemblers, for the same data?_
+18. Do you expect the same result between different assemblers, for the same data?
 
-Results may vary between different assemblers.
+The results would vary every time we use a different assembler .
+
 
 _19. What does it mean that coverage of a genome is 98% at depth of 40X?_
 
@@ -98,4 +99,18 @@ _20. Would you expect to see other letters than A, T, G, C in the DNA sequence o
 It might contain other letters such as N ( ambiguous base) which represents regions where the base cannot be confidently determined due to sequencing errors or gaps in the assembly.Other non-standard letters may indicate sequencing artifacts or contaminants.
 
 
+ASSEMBLY EVALUATION: 
+
+_21. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three._
+
+Commonly used metrics are N50 and L50 , N50 : This is statistical measure that represents the contiguity of an assembly and is defined as the length of the contig at which 50% of the total assembled bases are contained in contigs of equal or greater length.Higher N50 values indicate longer contiguous assemblies.
+
+L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
+
+22. How does your assembly compare with the reference assembly? What could
+have caused the differences?
+23. Why do you think your assembly is better/worse than the public one?
+
+
+BINNING : 
 
