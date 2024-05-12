@@ -36,7 +36,7 @@ _3. What parameters are of interest when looking into read quality?_
 Per -base sequence quality , Sequence length , GC content , Presence of adapter sequence and Read duplication rate.
 
 _4. How is the quality of your data?_
-
+The Phred score determines the quality of the data , here the score 
 
 _5. How important is read preprocessing for downstream analyses and why?_
 
@@ -50,8 +50,13 @@ Fails can be caused due to low- quality bases which can be a result from sequenc
 ### _READS PREPROCESSING: _
 
 7. How many reads have been discarded after trimming?
+
+323984 reads were dropped after trimming 
+
 8. How can this affect your future analyses and results?
+
 9. How is the quality of your data after trimming?
+
 10. What quality threshold did you choose for the leading/trailing/slidingwindow
 parameters, and why?
 
@@ -85,11 +90,6 @@ _17.Some assemblers can include a read-correction step before doing the assembly
 
 It helps to identify and correct errors in sequencing reads before assembly, this improves accuracy.
 
-18. Do you expect the same result between different assemblers, for the same data?
-
-The results would vary every time we use a different assembler .
-
-
 _19. What does it mean that coverage of a genome is 98% at depth of 40X?_
 
 A coverage of 98% at a depth of 40X indicates that 98% of the genome has been sequenced with an average depth of 40X.
@@ -106,10 +106,6 @@ _21. What are the measures that we can use to summarize the quality of an assemb
 Commonly used metrics are N50 and L50 , N50 : This is statistical measure that represents the contiguity of an assembly and is defined as the length of the contig at which 50% of the total assembled bases are contained in contigs of equal or greater length.Higher N50 values indicate longer contiguous assemblies.
 
 L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
-
-22. How does your assembly compare with the reference assembly? What could
-have caused the differences?
-23. Why do you think your assembly is better/worse than the public one?
 
 
 ### BINNING : 
