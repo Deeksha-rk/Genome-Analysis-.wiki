@@ -19,7 +19,7 @@ _1.What is the structure of a FASTQ file? How is the quality of the data stored 
 
 It begins with a @ followed by a unique identifier for the sequence read.Each base in the nucleotide sequence is represented by a single character ( A, T ,G ,C or U ) , separater is represented by a + between the nucleotide sequence and quality scores.
 
-_2.What is read preprocessing?_
+2.What is read preprocessing?
 
 Read preprocessing consists of few steps applied to raw data.
 Quality Control 
@@ -47,7 +47,7 @@ _6 .What can generate the “fails” in FastQC that you observe in your data? C
 Fails can be caused due to low- quality bases which can be a result from sequencing errors, poor sample or due to overrepresented sequences such as adapter sequences, PCR primers etc.One more reason can be because of high levels of repeated sequences.
 
 
-### _READS PREPROCESSING: _
+### _READS PREPROCESSING:_
 
 7. How many reads have been discarded after trimming?
 
