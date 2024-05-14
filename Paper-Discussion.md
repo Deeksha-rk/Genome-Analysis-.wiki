@@ -187,7 +187,7 @@ a. How could you improve them?
 b. What are the implications of erroneous IDs to the analyses?
 
 
-### 9.MAPPING : 
+### 8.MAPPING : 
 
 BWAMAPPING : Tool used for mapping RNA sequence to the genome for understanding the expression of the genes.
 
@@ -213,7 +213,7 @@ The genes which are not aligned is influenced by the type of sequencing data bei
 44. Do you see big differences between replicates?
 
 
-### 10.READ COUNTING : 
+### 9.READ COUNTING : 
 
 HTSEQ : This is used to know how many reads are mapped to the genes.
 
