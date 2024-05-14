@@ -46,25 +46,29 @@ _6 .What can generate the “fails” in FastQC that you observe in your data? C
 
 Fails can be caused due to low- quality bases which can be a result from sequencing errors, poor sample or due to overrepresented sequences such as adapter sequences, PCR primers etc.One more reason can be because of high levels of repeated sequences.
 
+TRIMMOMATIC : It is a java based command line used to trim and clean fastqc files.This helps in removing adapters, primers and contaminated sequences to improve the quality of the fastQ files.
+
+
 
 ### _READS PREPROCESSING:_
 
-TRIMMOMATIC : It is a java based command line used to trim and clean fastqc files. 
-
 7. How many reads have been discarded after trimming?
 
-323984 reads were dropped after trimming 
+323984 reads were dropped after trimming.
 
 8. How can this affect your future analyses and results?
 
 9. How is the quality of your data after trimming?
 
+As we know that by performing trimming we improve the overall quality of the data because we remove contaminants like adapters.
+ 
 10. What quality threshold did you choose for the leading/trailing/slidingwindow
 parameters, and why?
 
+The threshold I chose for leading : 20 , trailing : 20 because it makes sure that there are only high-quality bases are kept at the start and at the end which is important for the alignment.Sliding window threshold is 4:15 which means that the quality is any 4 segment of read must be 15 or else the trimming occurs from the leftmost base.
 
 **METAGENOME ASSEMBLY:**
-This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.
+This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
 
 
 ### 2._GENOME AND METAGENOME ASSEMBLY_
@@ -75,7 +79,9 @@ Genomic read assembly means to process of reconstruction the original DNA sequen
 
 12. What information can you get from the plots and reports given by the
 assembler (if you get any)?
+
 13. What intermediate steps generate informative output about the assembly?
+
 14. How many contigs do you expect? How many do you obtain?
 
 _15. What are “contigs”, “unitigs” and “scaffolds”?_
@@ -122,6 +128,9 @@ a. Do the numbers add up?
 
 b. Is this expected? What does it mean?
 
+
+
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/74d6e83e-bd04-47ee-b533-c416a57216ac)
 
 ### 5.BINNING EVALUATION : 
 
