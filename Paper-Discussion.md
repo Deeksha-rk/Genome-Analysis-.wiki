@@ -46,9 +46,7 @@ _6 .What can generate the “fails” in FastQC that you observe in your data? C
 
 Fails can be caused due to low- quality bases which can be a result from sequencing errors, poor sample or due to overrepresented sequences such as adapter sequences, PCR primers etc.One more reason can be because of high levels of repeated sequences.
 
-TRIMMOMATIC : It is a java based command line used to trim and clean fastqc files.This helps in removing adapters, primers and contaminated sequences to improve the quality of the fastQ files.
-
-
+**TRIMMOMATIC**: It is a java based command line used to trim and clean fastqc files.This helps in removing adapters, primers and contaminated sequences to improve the quality of the fastQ files.
 
 ### _READS PREPROCESSING:_
 
@@ -106,8 +104,11 @@ _20. Would you expect to see other letters than A, T, G, C in the DNA sequence o
 
 It might contain other letters such as N ( ambiguous base) which represents regions where the base cannot be confidently determined due to sequencing errors or gaps in the assembly.Other non-standard letters may indicate sequencing artifacts or contaminants.
 
-
 ### 3.ASSEMBLY EVALUATION: 
+
+METAQUAST : This is an assessment tool for the assemblies , this gives an insight about the metagenome assembly as well as the number of contigs.This works well with multiple assemblies.
+We do this to check the quality of the assembly like the length of largest contig and calculate the statistics like N50 and L50.
+
 
 _21. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three._
 
@@ -116,7 +117,12 @@ Commonly used metrics are N50 and L50 , N50 : This is statistical measure that r
 L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
 
 
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/fb6d61b2-ee49-4e48-b999-a7153c5ac8ee)
+
 ### 4.BINNING : 
+
+**METABAT**: This is a tool used for binning the different contigs into individual genome .binning is used when we have to group contigs into the same microbial genome.
+After the assembly we get different lengths of contigs which need to be sorted and then reconstruct the genomes.
 
 _24. Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they?_
 
@@ -124,15 +130,13 @@ The bins which are generated using Metabat represent groups of contigs that are 
 
 25. Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
 a. Do the numbers add up?
-
+26 bins were created 
 
 b. Is this expected? What does it mean?
 
-
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/fb6d61b2-ee49-4e48-b999-a7153c5ac8ee)
-
-
 ### 5.BINNING EVALUATION : 
+
+**CheckM:** This tool is used to calculate the quality of completeness and contamination of the genome.
 
 26. How does CheckM estimate the completeness of your genomes? And the contamination values?** Do you think this reflects the actual completeness and contamination of your genomes?**
 
@@ -146,7 +150,9 @@ _28. Is it useful to have a rough ID of your assembled genome? Why?_
 
 Yes ,it is useful because it helps in understanding the microbial ecosystem functions and predicting the metabolic potential.This also facilitates the downstream analyses such as pathway reconstruction , gene annotation etc.
 
-### 6.ANNOTATION : 
+### 6.ANNOTATION :
+
+PROKKA: This tool is used for annotating bacterial and archaeal genomes quickly and accurately.The output of these analysis is in the form of .fna and .gff
 
 _29. What is the difference between structural and functional annotation?_
 
@@ -160,6 +166,8 @@ Software can detect CDS ,non coding RNA, regulatory elements and other structura
 31. How many features of each kind are detected in your contigs? Do you detect
 the same number of features as the authors? How do they differ?
 
+No here we do not get the same number of features because the dataset was reduced.
+
 _32.Why is it more difficult to do the functional annotation in eukaryotic genomes?_
 
 Few factors are responsible for this such as larger genome size,complex gene structure(introns, exons, alternative splicing) and genomic variability.
@@ -171,17 +179,9 @@ Presence of more number of these proteins indicate gaps in understanding gene fu
 34.How can you evaluate the quality of the obtained functional annotation?
 
 
-### 7.HOMOLOGY SEARCH:
+### 7.PHYLOGENETIC PLACEMENT: 
 
-35. What available variants of Blast+ are out there and what type of query/database do they use?
-blastp - used for nucleotide nucleotide searches,blastn - used for protein-protein searches,blastx- used for nucleotide-protein searches,tblastn- used for protein-nucleotide searches ,tblastx - used 
-
-36. How relevant is the output format that you choose?
-37. What is the e-value and the bitscore? How do they relate to your database’s
-size? Do we expect low or high values of e-values and bitscores for the best
-blast matches?
-
-### 8.PHYLOGENETIC PLACEMENT: 
+PHYLOPHLAN : This tool is used to construct the phylogentic tress based on the whole genome data.It helps to understand the evolutionary relationships of closely related species.
 
 38. How precise are the taxonomic IDs you got?
 a. How could you improve them?
@@ -189,6 +189,9 @@ b. What are the implications of erroneous IDs to the analyses?
 
 
 ### 9.MAPPING : 
+
+BWAMAPPING : Tool used for mapping RNA sequence to the genome for understanding the expression of the genes.
+
 
 39. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?
 
@@ -212,6 +215,8 @@ The genes which are not aligned is influenced by the type of sequencing data bei
 
 
 ### 10.READ COUNTING : 
+
+HTSEQ : This is used to know how many reads are mapped to the genes.
 
 49. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
