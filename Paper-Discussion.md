@@ -129,8 +129,8 @@ a. Do the numbers add up?
 b. Is this expected? What does it mean?
 
 
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/fb6d61b2-ee49-4e48-b999-a7153c5ac8ee)
 
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/74d6e83e-bd04-47ee-b533-c416a57216ac)
 
 ### 5.BINNING EVALUATION : 
 
