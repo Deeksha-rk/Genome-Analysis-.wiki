@@ -117,7 +117,6 @@ Commonly used metrics are N50 and L50 , N50 : This is statistical measure that r
 L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
 
 
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/fb6d61b2-ee49-4e48-b999-a7153c5ac8ee)
 
 ### 4.BINNING : 
 
