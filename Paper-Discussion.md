@@ -49,6 +49,8 @@ Fails can be caused due to low- quality bases which can be a result from sequenc
 
 ### _READS PREPROCESSING:_
 
+TRIMMOMATIC : It is a java based command line used to trim and clean fastqc files. 
+
 7. How many reads have been discarded after trimming?
 
 323984 reads were dropped after trimming 
