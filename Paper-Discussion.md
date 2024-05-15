@@ -30,6 +30,10 @@ Per base quality of paired RNA trimmed sample.(SRR4342137_1U)
 
 <img width="913" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/2766daac-2681-47cc-8ed2-c5dfdf36a89f">
 
+Parameters : 
+The threshold I chose for leading : 20 , trailing : 20 because it makes sure that there are only high-quality bases are kept at the start and at the end which is important for the alignment.Sliding window threshold is 4:15 which means that the quality is any 4 segment of read must be 15 or else the trimming occurs from the leftmost base.
+
+Interpretation : 
 
 
 
