@@ -45,7 +45,7 @@ Quality after trimming were also very similar it lies between (29 - 40).
 
 ## **2.GENOME AND METAGENOME ASSEMBLY**
 
-**MEGAHIT:** This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.[3](https://github.com/voutcn/megahit)
+**MEGAHIT:** This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly here the forward and the reverse strand have to be aligned to get a whole genome.This process is used to assemble the read quality to contigs.[3](https://github.com/voutcn/megahit)
 
 Interpretation: By assembling these bacterioplankton lineage we can understand the genetic adaptations that allow them to grow in regions with low oxygen.These are tiny but play a major role in the marine environment.They help in breaking down the organic materials, which helps in understanding their ecological roles.The output of the assembly is in the form of contigs(Contigs are reads which are obtained from overlapping genes) and according to our research paper we get around 28,080 contigs which are larger than 3000 base pairs ,however we cannot expect this kind of number when we run our assembly because we have a reduced dataset.The smaller the dataset the lower is the coverage which leads to smaller number of contigs.
 Here I get 326499 contigs , total 235744141 bp.
@@ -71,7 +71,7 @@ L50 : These are the number of contigs which cover 50% of the total assembled bas
 
 **METABAT**: This is a tool used for binning, which groups various contigs into specific microbial genomes.Usually after sequencing we get a number of contigs of various lengths, METABAT helps in organising these contigs in bins which represent a distinct genome.[5](https://bitbucket.org/berkeleylab/metabat/wiki/Home)
 
-Interpretation : These bacterioplankton cannot be grown in labs which restricts a research to study them completely, using this technique we can arrange the genomes from DNA sequence which were extracted from the marine environment.Reconstruction of these genomes which give a clear picture as to how they function.Here I was able to group contigs into a total of 26 bins.In order to get these bins the tool uses algorithms that merges coverage and nucleotide frequencies.Metabat usually uses two key features to sort contigs first one is coverage , which shows how many times the DNA has been sequenced.This determines how prevalent or abundant certain sections of DNA are in the sample.
+Interpretation : These bacterioplankton cannot be grown in labs which restricts a researcher to study them completely, using this technique we can arrange the genomes from DNA sequence which were extracted from the marine environment.Reconstruction of these genomes which give a clear picture as to how they function.Here I was able to group contigs into a total of 26 bins.Metabat usually uses two key features to sort contigs first one is coverage , which shows how many times the DNA has been sequenced.This determines how prevalent or abundant certain sections of DNA are in the sample.
 The second algorithm which is the nucleotide frequencies looks at the occurrence of every possible combination of 4 nucleotides present in the DNA ,this is unique to different species which is useful comparing DNA of different microbial species.
 The total number of contigs obtained with these bins sum upto 8276 and the number of contigs obtained from assembly was around 326499.This shows it is substantially less than the contigs from the assembly which implies that all contigs are not included in the bins.This could be due to many reasons such as contigs could be short or due to poor quality.
 We can observe there are smaller number of contigs in the bins which explains that the software may not create additional bins.In order to create more number of bins we must utilise the entire DNA sequence which would produce more number of contigs and are longer.
@@ -112,7 +112,7 @@ Parameters : -- kingdom
 
 Interpretation : This helps to know how closely related the different bacterioplankton species are in the dead zone.We can identify the traits which explains how the bacterioplankton adapt to low-oxygen condition.
 Bins such as 3,6,13,14 have been assigned to specific taxonomic classifications ,they have a broad classification of classes like the Proteobacteria and Actinobacteria.Bin 14 is identified as some type of Rhrodobacteraceae bacterium.
-Significant number of bins - 2,5 and 9 are noted as SGB which are not present in the database suggesting that these genomes share similarities with known genomes.These bins represent novel species that are not characterised yet.There are ways to improve these either by using a different approach or by targeted sequencing.
+Significant number of bins - 2,5 and 9 are noted as SGB(species-specific branch group) which are not present in the database suggesting that these genomes share similarities with known genomes.These bins represent novel species that are not characterised yet.There are ways to improve these either by using a different approach or by targeted sequencing.
 This result is more accurate than CheckM but lacks precision.If it leads to incorrect phylogenetic placement which can skew the perceived abundance of species ,potentially misleading to conclusions about the microbial composition in analysed DNA samples.This suggests that the bacteria cannot survive in the dead zone.
 
 <img width="722" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/505ed34f-ee78-43ec-8c76-980fdcac2cf7">
@@ -124,7 +124,7 @@ This result is more accurate than CheckM but lacks precision.If it leads to inco
 
 **BWAMAPPING:** Tool used for mapping RNA sequence to the genome for understanding the expression of the genes.[9](https://bio-bwa.sourceforge.net/bwa.shtml)
 
-Interpretation : This helps to align the sequence reads to the reference genome or contigs obtained from assembly.This is the part which examines the  RNA reads from oxygen rich and poor environment(oxic and hypoxic) and gives insights as to how genes respond.We map the RNA to the bins and use samtools to convert sam files to bam files to conserve the space.
+Interpretation : This helps to align the sequence reads to the reference genome or contigs obtained from assembly.This is the part which examines the RNA reads from oxygen rich and poor environment(oxic and hypoxic) and gives insights as to how genes respond.We map the RNA to the bins and use samtools to convert sam files to bam files to conserve the space.
 
 
 <img width="604" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/6c1ccbe5-1502-4ccc-a760-31c18f38df64">
