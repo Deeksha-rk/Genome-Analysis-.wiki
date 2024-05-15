@@ -63,30 +63,23 @@ L50 : These are the number of contigs which cover 50% of the total assembled bas
 
 **METABAT**: This is a tool used for binning, which groups various contigs into specific microbial genomes.Usually after we sequence we get a number of contigs of various lengths, METABAT helps in organising these contigs in bins which represent a distinct genome.
 
-Interpretation : Here I was able to group contigs into a total of 26 bins.In order to get these bins the tool uses algorithms that merges coverage and nucleotide frequencies.Metabat usually uses two key features to sort contigs first one is coverage , which shows how many times the DNA has been sequenced.
+Interpretation : Here I was able to group contigs into a total of 26 bins.In order to get these bins the tool uses algorithms that merges coverage and nucleotide frequencies.Metabat usually uses two key features to sort contigs first one is coverage , which shows how many times the DNA has been sequenced.This determines how prevalent or abundant certain sections of DNA are in the sample.
+The second algorithm which is the nucleotide frequencies looks at the occurrence of every possible combination of 4 nucleotides present in the DNA ,this is unique to different species which is useful comparing DNA of different microbial species.
+The total number of contigs obtained with these bins sum upto 8276 and the number of contigs obtained from assembly was around 326499.This shows it is substantially less than the contigs from the assembly which tells all contigs are not bins 
+We can observe there are smaller number of contigs in the bins which explains that the software may not create additional bins.In order to create more number of bins we must utilise the entire DNA sequence which would produce more number of contigs and are longer.
 
 
-
-
-
-
-
-
-
-_24. Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they?_
-
-The bins which are generated using Metabat represent groups of contigs that are derived from the same microbial species or genomic fragment within a sample.This uses a clustering algorithm that integrates contig coverage information and tetra nucleotide frequency to group contigs into bins.The binning approach allows for the separation and identification of individual microbial genomes.
-Coverage tells about the number of reads which were made available for each base inside a contig.Tetranucleotide frequency displays how frequently a particular sequence can be found in genome.
-
-25. Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
 <img width="203" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/f35830ee-a1fe-42d9-9770-09ff6ba3acf6">
 
-a. Do the numbers add up?
-
-b. Is this expected? What does it mean?
 
 
-The software might not be able to generate extra bins which could be the reasons for the lower length of contigs in the assembly.Amore effective assembly which uses the entire DNA sequence would result in both longer contig length and coverage.This will lead to the generation of more number of bins.
+
+
+
+
+
+
+The software might not be able to generate extra bins which could be the reasons for the lower length of contigs in the assembly.A more effective assembly which uses the entire DNA sequence would result in both longer contig length and coverage.This will lead to the generation of more number of bins.
 
 ## **5.BINNING EVALUATION :** 
 
