@@ -1,16 +1,43 @@
 # **INTRODUCTION:**
-The paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone” analyses the metabolic activities of the uncultivated bacterioplankton lineages in the northern Gulf of Mexico, specifically which are in the hypoxic regions also known as the " Dead Zones" .This studies shows that microbial communities inhabiting in these regions help in biochemical cycling.
+The paper "Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone” delves into the metabolic functions of unexplored bacterioplankton lineages found in hypoxic (low oxygen) areas also known as dead zones.This research shows how microbial communities in these regions contribute to the biochemical cycling.
 
-# **SIGNIFICANCE:**
-To understand the roles of these uncultivated bacterioplankton lineages is very important for elucidating the biochemical process in the hypoxic regions , the results from these studies could contribute to the knowledge of microbial ecology, biogeochemistry etc in the marine environment which can be impacted by the antrhopogenic(environmental changes caused by people) activities.
-
-The research focuses on identifying the metabolic pathways and enzymatic activities associated with this particular lineage.
-
-
+# **SIGNIFICANCE:** 
+In order to understand the roles of these lineages it is crucial to elucidate on the biochemical process in the hypoxic regions, this study also helps to know the microbial ecology and biogeochemistry in marine environments which are affected by human activities.This research aims to point the specific pathways and enzymatic activities unique to this group.
 
 ## 1.**DATA PREPROCESSING:**
 The first step in any analysis is understanding the quality of the data, here the raw sequencing reads were subjected to quality control to remove the low quality reads, adapter sequences and artifacts.
-QC begins with assesing the raw sequins which are generated using ILLUMINA .Here FastQC is used as software tool to get a detailed report on per-base sequence quality , GC content and adapter contamination.
+Quality Control begins by examining the raw data which were produced by ILLUMINA technology.
+
+**FASTQC:** This is a software tool which provides a detailed report about the quality of the raw data which is obtained from various high throughput sequencing technologies.
+
+**TRIMMOMATIC**: It is a java based command line used to trim and clean fastqc files.This helps in removing adapters, primers and contaminated sequences to improve the quality of the fastQ files.
+
+DNA Trimmed : 
+
+<img width="923" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/647807d9-c786-4575-a8c3-ddb874ae1964">
+
+RNA Untrimmed : 
+
+<img width="947" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/fe88fdce-a420-4e09-be1f-333bed16e83d">
+
+RNA Trimmed : 
+
+Per base quality of paired RNA trimmed sample.(SRR4342137_1P)
+
+<img width="881" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/e5b128e3-a235-4ad4-9394-f2184af30cba">
+
+Per base quality of paired RNA trimmed sample.(SRR4342137_1U)
+
+<img width="913" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/2766daac-2681-47cc-8ed2-c5dfdf36a89f">
+
+
+
+
+
+
+
+
+
 
 
 Questions : 
@@ -47,26 +74,6 @@ _6 .What can generate the “fails” in FastQC that you observe in your data? C
 
 Fails can be caused due to low- quality bases which can be a result from sequencing errors, poor sample or due to overrepresented sequences such as adapter sequences, PCR primers etc.One more reason can be because of high levels of repeated sequences.
 
-**TRIMMOMATIC**: It is a java based command line used to trim and clean fastqc files.This helps in removing adapters, primers and contaminated sequences to improve the quality of the fastQ files.
-
-
-DNA Trimmed : 
-
-<img width="923" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/647807d9-c786-4575-a8c3-ddb874ae1964">
-
-RNA Untrimmed : 
-
-<img width="947" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/fe88fdce-a420-4e09-be1f-333bed16e83d">
-
-RNA Trimmed : 
-
-Per base quality of paired RNA trimmed sample.(SRR4342137_1P)
-
-<img width="881" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/e5b128e3-a235-4ad4-9394-f2184af30cba">
-
-Per base quality of paired RNA trimmed sample.(SRR4342137_1U)
-
-<img width="913" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/2766daac-2681-47cc-8ed2-c5dfdf36a89f">
 
 
 **### _READS PREPROCESSING:_**
