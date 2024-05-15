@@ -33,8 +33,17 @@ Per base quality of paired RNA trimmed sample.(SRR4342137_1U)
 Parameters : 
 The threshold I chose for leading : 20 , trailing : 20 because it makes sure that there are only high-quality bases are kept at the start and at the end which is important for the alignment.Sliding window threshold is 4:15 which means that the quality is any 4 segment of read must be 15 or else the trimming occurs from the leftmost base.
 
-Interpretation : 
+Interpretation : The FastQC files begin with a @ followed by a unique identifier for the sequence read.Each base in the nucleotide sequence is represented by a single character ( A, T ,G ,C or U ) , separater is represented by a + between the nucleotide sequence and quality scores.The quality of these is reads is given by the Phred score - 
+About 323984 reads were dropped after trimming.This will lead to a better quality of data and reduce the likelihood of errors.
+Quality after trimming.
 
+
+
+## **2.GENOME AND METAGENOME ASSEMBLY**
+
+**MEGAHIT:**This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
+
+Interpretation: We do the genomic read assembly to  
 
 
 
