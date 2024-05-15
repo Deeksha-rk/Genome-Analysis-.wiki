@@ -37,9 +37,9 @@ The threshold I chose for leading : 20 ,trailing : 20 because it makes sure that
 Interpretation : Using FastQC we can detect the errors or issues with the data before moving to complex analysis.
 Trimming helps to remove unwanted data such as adapters, low quality sequences.This will help in getting better accuracy of gene identification and genomic interpretations.For this study of bacterioplankton in the dead zone these steps are required to understand the genetic and metabolic diversity which give insights about the nutrient cycling under low oxygen conditions.
 
-The FastQC files begin with a @ followed by a unique identifier for the sequence read.Each base in the nucleotide sequence is represented by a single character ( A, T ,G ,C or U ) , separater is represented by a + between the nucleotide sequence and quality scores.The quality of these is reads is given by the Phred score - 
+The FastQC files begin with a @ followed by a unique identifier for the sequence read.Each base in the nucleotide sequence is represented by a single character ( A, T ,G ,C or U ) , separater is represented by a + between the nucleotide sequence and quality scores.The quality of these is reads is given by the Phred score , the score lies between (30 - 40) 
 About 323984 reads were dropped after trimming.This will lead to a better quality of data and reduce the likelihood of errors.
-Quality after trimming.
+Quality after trimming were also very similar it lies between (29 - 40).
 
 ***
 
