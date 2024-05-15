@@ -77,9 +77,11 @@ Per base quality of paired RNA trimmed sample.(SRR4342137_1U)
 
 8. How can this affect your future analyses and results?
 
+Removing adapters and low quality bases would enhance the results ,leading to better accuracy and reducing likelihood of errors.This could also impact in data loss especially in case of smaller transcriptome, even if a portion of data is discarded a majority of reads would still be retained, minimising the effects on the analysis.
+
 9. How is the quality of your data after trimming?
 
-As we know that by performing trimming we improve the overall quality of the data because we remove contaminants like adapters.
+
  
 10. What quality threshold did you choose for the leading/trailing/slidingwindow
 parameters, and why?
