@@ -234,7 +234,8 @@ In public health , precise identification of pathogens is crucial for diagnosis 
 
 This result is more accurate than CheckM but lacks precision.If it leads to incorrect phylogenetic placement which can skew the perceived abundance of species ,potentially misleading to conclusions about the microbial composition in analysed DNA samples.This suggests that the bacteria cannot survive in the dead zone.
 
-<img width="1429" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/ab7d5401-d762-4901-9f8b-6e01529c9d7f">
+<img width="722" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/505ed34f-ee78-43ec-8c76-980fdcac2cf7">
+
 
 ### 8.MAPPING : 
 
@@ -275,4 +276,4 @@ Metagenomics project often involve the analysis of complex microbial communities
 
 
 
-**#REFRENCES :** 
+**#REFRENCES:** 
