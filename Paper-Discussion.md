@@ -41,21 +41,24 @@ Quality after trimming.
 
 ## **2.GENOME AND METAGENOME ASSEMBLY**
 
-**MEGAHIT:**This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
+**MEGAHIT:** This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
 
 Interpretation: Contigs are reads which are obtained from overlapping genes and according to our research paper we get around 28,080 contigs which are larger than 3000 base pairs ,however we cannot expect this kind of number when we run our assembly because we have a reduced dataset.The smaller the dataset the lower is the coverage which leads to smaller number of contigs.
-Here I get 326499 contigs , total 235744141 bp.The assembler gives a number of statistical metrics such as N50,L50 here N50 represents the length of the contigs at which half of the entire assembly's bases can be found in contigs of this length or longer.Higher N50 values indicate longer contiguous assemblies.
+Here I get 326499 contigs , total 235744141 bp.
+Few intermediate ways were we get the assembly output is by doing a k-mer analysis which gives an estimation of the genome size and the repeated content.k-mers are short sequences which are extracted from the assembled contigs.
+
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/b7617c5e-2a48-48ee-8de9-a88c9dc9d6ef)
+
+## **3.ASSEMBLY EVALUATION:** 
+
+**METAQUAST:** This is an assessment tool for the assemblies , this gives an insight about the metagenome assembly as well as the number of contigs.This works well with multiple assemblies.
+We do this to check the quality of the assembly like the length of largest contig and calculate the statistics like N50 and L50.
+
+Interpretation : The assembler gives a number of statistical metrics such as N50,L50 here N50 represents the length of the contigs at which half of the entire assembly's bases can be found in contigs of this length or longer.Higher N50 values indicate longer contiguous assemblies.
 L50 : These are the number of contigs which cover 50% of the total assembled bases.Lower the L50 values indicate a more contiguous assembly.
-Few intermediate ways were we get the assembly output is by doing a k-mer analysis which gives an estimation of the genome size and the repeated content.
 
 
-
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/417bd9d0-7034-49df-9621-663dc0a58e2a)
-
-
-
-
-
+[image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/417bd9d0-7034-49df-9621-663dc0a58e2a)
 
 
 Questions : 
@@ -158,7 +161,7 @@ _20. Would you expect to see other letters than A, T, G, C in the DNA sequence o
 
 It might contain other letters such as N ( ambiguous base) which represents regions where the base cannot be confidently determined due to sequencing errors or gaps in the assembly.Other non-standard letters may indicate sequencing artifacts or contaminants.
 
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/b7617c5e-2a48-48ee-8de9-a88c9dc9d6ef)
+
 
 ## **3.ASSEMBLY EVALUATION:** 
 
@@ -172,7 +175,7 @@ Commonly used metrics are N50 and L50 , N50 : This is statistical measure that r
 
 L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
 
-
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/417bd9d0-7034-49df-9621-663dc0a58e2a)
 
 
 ## **4.BINNING :** 
