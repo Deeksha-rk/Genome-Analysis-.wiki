@@ -138,6 +138,12 @@ Interpretation : This helps to align the sequence reads to the reference genome 
 
 Interpretation : in this paper HTSeq was used to analyse the RNA -Seq data , the counts from this tool helps in understanding the changes in different environmental conditions, researches were able to answer which genes were responsive to oxygen availability(about the adaptations in oxic or hypoxic conditions) 
 
+Few counts : 
+
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/95a8fe02-2a4a-4259-b7b9-a7801475a6b3)
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/a4f2a459-e2c5-49a3-8e12-72040071a2ca)
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/11aeec06-a2a9-4a9b-b2d4-d951fa300dd5)
+
 
 
 ***
