@@ -38,6 +38,7 @@ Per -base sequence quality , Sequence length , GC content , Presence of adapter 
 _4. How is the quality of your data?_
 The Phred score determines the quality of the data , here the score 
 
+
 _5. How important is read preprocessing for downstream analyses and why?_
 
 Read preprocessing is important in downstream analyses because it helps with accuracy and reliability ,Bias reduction ,Enhanced Sensitivity , improved alignment and assembly and minimised batch effects.
@@ -48,7 +49,27 @@ Fails can be caused due to low- quality bases which can be a result from sequenc
 
 **TRIMMOMATIC**: It is a java based command line used to trim and clean fastqc files.This helps in removing adapters, primers and contaminated sequences to improve the quality of the fastQ files.
 
-### _READS PREPROCESSING:_
+
+DNA Trimmed : 
+
+<img width="923" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/647807d9-c786-4575-a8c3-ddb874ae1964">
+
+RNA Untrimmed : 
+
+<img width="947" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/fe88fdce-a420-4e09-be1f-333bed16e83d">
+
+RNA Trimmed : 
+
+Per base quality of paired RNA trimmed sample.(SRR4342137_1P)
+
+<img width="881" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/e5b128e3-a235-4ad4-9394-f2184af30cba">
+
+Per base quality of paired RNA trimmed sample.(SRR4342137_1U)
+
+<img width="913" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/2766daac-2681-47cc-8ed2-c5dfdf36a89f">
+
+
+**### _READS PREPROCESSING:_**
 
 7. How many reads have been discarded after trimming?
 
@@ -75,12 +96,16 @@ This is a process of reconstruction of the genomic sequence of multiple microbia
 
 Genomic read assembly means to process of reconstruction the original DNA sequence from short sequencing reads.The goal is to piece together overlapping reads to generate longer contiguous sequence that represent the underlying genomic regions.
 
-12. What information can you get from the plots and reports given by the
-assembler (if you get any)?
+12. What information can you get from the plots and reports given by the assembler (if you get any)?
+
+As per my knowledge we do not get any plots as such but there are statistics which gives information about the N50,L50 and the number of contigs.
 
 13. What intermediate steps generate informative output about the assembly?
+One of them is the k-mer analysis which helps in estimation of the genome size, evaluate repeat content.From running the assembly an intermediate contigs file which has information about the contigs assembled from the de Bruijn graph of order k.These can be converted into different formats for visualisation.
 
 14. How many contigs do you expect? How many do you obtain?
+
+
 
 _15. What are “contigs”, “unitigs” and “scaffolds”?_
 
@@ -116,7 +141,7 @@ Commonly used metrics are N50 and L50 , N50 : This is statistical measure that r
 
 L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
 
-
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/b7617c5e-2a48-48ee-8de9-a88c9dc9d6ef)
 
 ### 4.BINNING : 
 
