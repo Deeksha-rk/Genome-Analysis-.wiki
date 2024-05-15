@@ -47,7 +47,7 @@ Interpretation: Contigs are reads which are obtained from overlapping genes and 
 Here I get 326499 contigs , total 235744141 bp.
 Few intermediate ways were we get the assembly output is by doing a k-mer analysis which gives an estimation of the genome size and the repeated content.k-mers are short sequences which are extracted from the assembled contigs.
 
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/b7617c5e-2a48-48ee-8de9-a88c9dc9d6ef)
+[image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/b7617c5e-2a48-48ee-8de9-a88c9dc9d6ef)
 
 ## **3.ASSEMBLY EVALUATION:** 
 
@@ -57,131 +57,21 @@ We do this to check the quality of the assembly like the length of largest conti
 Interpretation : The assembler gives a number of statistical metrics such as N50,L50 here N50 represents the length of the contigs at which half of the entire assembly's bases can be found in contigs of this length or longer.Higher N50 values indicate longer contiguous assemblies.
 L50 : These are the number of contigs which cover 50% of the total assembled bases.Lower the L50 values indicate a more contiguous assembly.
 
-
 [image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/417bd9d0-7034-49df-9621-663dc0a58e2a)
-
-
-Questions : 
-
-_1.What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?_
-
-It begins with a @ followed by a unique identifier for the sequence read.Each base in the nucleotide sequence is represented by a single character ( A, T ,G ,C or U ) , separater is represented by a + between the nucleotide sequence and quality scores.
-
-2.What is read preprocessing?
-
-Read preprocessing consists of few steps applied to raw data.
-Quality Control 
-Read Trimming 
-Read Filtering 
-Error Correction 
-Duplication Removal 
-Adapter Trimming 
-Paired-end read Mapping 
-
-
-_3. What parameters are of interest when looking into read quality?_
-
-Per -base sequence quality , Sequence length , GC content , Presence of adapter sequence and Read duplication rate.
-
-_4. How is the quality of your data?_
-The Phred score determines the quality of the data , here the score 
-
-
-_5. How important is read preprocessing for downstream analyses and why?_
-
-Read preprocessing is important in downstream analyses because it helps with accuracy and reliability ,Bias reduction ,Enhanced Sensitivity , improved alignment and assembly and minimised batch effects.
-
-_6 .What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?_
-
-Fails can be caused due to low- quality bases which can be a result from sequencing errors, poor sample or due to overrepresented sequences such as adapter sequences, PCR primers etc.One more reason can be because of high levels of repeated sequences.
-
-
-
-**### _READS PREPROCESSING:_**
-
-7. How many reads have been discarded after trimming?
-
-323984 reads were dropped after trimming.
-
-8. How can this affect your future analyses and results?
-
-Removing adapters and low quality bases would enhance the results ,leading to better accuracy and reducing likelihood of errors.This could also impact in data loss especially in case of smaller transcriptome, even if a portion of data is discarded a majority of reads would still be retained, minimising the effects on the analysis.
-
-9. How is the quality of your data after trimming?
-
-
- 
-10. What quality threshold did you choose for the leading/trailing/slidingwindow
-parameters, and why?
-
-The threshold I chose for leading : 20 , trailing : 20 because it makes sure that there are only high-quality bases are kept at the start and at the end which is important for the alignment.Sliding window threshold is 4:15 which means that the quality is any 4 segment of read must be 15 or else the trimming occurs from the leftmost base.
-
-
-
-
-## **2.GENOME AND METAGENOME ASSEMBLY**
-
-**MEGAHIT:**This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
-
-11. What does it mean to assemble genomic reads and what should the output be?
-
-Genomic read assembly means to process of reconstruction the original DNA sequence from short sequencing reads.The goal is to piece together overlapping reads to generate longer contiguous sequence that represent the underlying genomic regions.
-
-12. What information can you get from the plots and reports given by the assembler (if you get any)?
-
-As per my knowledge we do not get any plots as such but there are statistics which gives information about the N50,L50 and the number of contigs.
-
-13. What intermediate steps generate informative output about the assembly?
-One of them is the k-mer analysis which helps in estimation of the genome size, evaluate repeat content.From running the assembly an intermediate contigs file which has information about the contigs assembled from the de Bruijn graph of order k.These can be converted into different formats for visualisation.
-
-14. How many contigs do you expect? How many do you obtain?
-
-According to the research paper we get around 28,080 contigs which are larger than 3000 base pairs ,however we cannot expect this kind of number when we run our assembly because we have a reduced dataset.The smaller the dataset the lower is the coverage which leads to smaller number of contigs.
-Here I get 326499 contigs , total 235744141 bp.
-
-_15. What are “contigs”, “unitigs” and “scaffolds”?_
-
-Contigs: contiguous sequence of DNA assembled from overlapped reads.
-Unitigs : Unique sequences of DNA that represent non-repetitive regions in the genome.
-Scaffolds: Ordered and oriented sets of contigs connected by gaps.
-
-_16. What are the k-mers? What are the problems and benefits of choosing a small or a large k-mer?_
-
-They are short subsequences of length k extracted from from sequencing reads or assembled contigs.Smaller k size improves the sensitivity for detecting the overlaps , on the other hand larger k size reduces the ambiguity but may lead to decreased sensitivity for detecting overlaps.
-
-_17.Some assemblers can include a read-correction step before doing the assembly. What is this step doing?_
-
-It helps to identify and correct errors in sequencing reads before assembly, this improves accuracy.
-
-_19. What does it mean that coverage of a genome is 98% at depth of 40X?_
-
-A coverage of 98% at a depth of 40X indicates that 98% of the genome has been sequenced with an average depth of 40X.
-
-_20. Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?_
-
-It might contain other letters such as N ( ambiguous base) which represents regions where the base cannot be confidently determined due to sequencing errors or gaps in the assembly.Other non-standard letters may indicate sequencing artifacts or contaminants.
-
-
-
-## **3.ASSEMBLY EVALUATION:** 
-
-**METAQUAST:** This is an assessment tool for the assemblies , this gives an insight about the metagenome assembly as well as the number of contigs.This works well with multiple assemblies.
-We do this to check the quality of the assembly like the length of largest contig and calculate the statistics like N50 and L50.
-
-
-_21. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three._
-
-Commonly used metrics are N50 and L50 , N50 : This is statistical measure that represents the contiguity of an assembly and is defined as the length of the contig at which 50% of the total assembled bases are contained in contigs of equal or greater length.Higher N50 values indicate longer contiguous assemblies.
-
-L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
-
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/417bd9d0-7034-49df-9621-663dc0a58e2a)
-
 
 ## **4.BINNING :** 
 
-**METABAT**: This is a tool used for binning the different contigs into individual genome .binning is used when we have to group contigs into the same microbial genome.
-After the assembly we get different lengths of contigs which need to be sorted and then reconstruct the genomes.A total of 26 bins were obtained.
+**METABAT**: This is a tool used for binning, which groups various contigs into specific microbial genomes.Usually after we sequence we get a number of contigs of various lengths, METABAT helps in organising these contigs in bins which represent a distinct genome.
+
+Interpretation : Here I was able to group contigs into a total of 26 bins.In order to get these bins the tool uses algorithms that merges coverage and nucleotide frequencies.Metabat usually uses two key features to sort contigs first one is coverage , which shows how many times the DNA has been sequenced.
+
+
+
+
+
+
+
+
 
 _24. Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they?_
 
