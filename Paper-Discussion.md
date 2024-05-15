@@ -43,9 +43,14 @@ Quality after trimming.
 
 **MEGAHIT:**This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
 
-Interpretation: We do the genomic read assembly to  
+Interpretation: Contigs are reads which are obtained from overlapping genes and according to our research paper we get around 28,080 contigs which are larger than 3000 base pairs ,however we cannot expect this kind of number when we run our assembly because we have a reduced dataset.The smaller the dataset the lower is the coverage which leads to smaller number of contigs.
+Here I get 326499 contigs , total 235744141 bp.The assembler gives a number of statistical metrics such as N50,L50 here N50 represents the length of the contigs at which half of the entire assembly's bases can be found in contigs of this length or longer.Higher N50 values indicate longer contiguous assemblies.
+L50 : These are the number of contigs which cover 50% of the total assembled bases.Lower the L50 values indicate a more contiguous assembly.
+Few intermediate ways were we get the assembly output is by doing a k-mer analysis which gives an estimation of the genome size and the repeated content.
 
 
+
+![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/417bd9d0-7034-49df-9621-663dc0a58e2a)
 
 
 
@@ -128,7 +133,7 @@ One of them is the k-mer analysis which helps in estimation of the genome size, 
 
 14. How many contigs do you expect? How many do you obtain?
 
-According to the research paper we get around 28080 contigs which are larger than 3kbp , we cannot expect this kind of number when we run our assembly because we have a reduced dataset, this leads to a reduction in the coverage and we get contigs which are less than 3kbp.
+According to the research paper we get around 28,080 contigs which are larger than 3000 base pairs ,however we cannot expect this kind of number when we run our assembly because we have a reduced dataset.The smaller the dataset the lower is the coverage which leads to smaller number of contigs.
 Here I get 326499 contigs , total 235744141 bp.
 
 _15. What are “contigs”, “unitigs” and “scaffolds”?_
@@ -167,7 +172,7 @@ Commonly used metrics are N50 and L50 , N50 : This is statistical measure that r
 
 L50: This is the number of contigs needed to cover 50% of the total assembled bases.Lower L50 values indicate a more contiguous assembly.
 
-![image](https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/417bd9d0-7034-49df-9621-663dc0a58e2a)
+
 
 
 ## **4.BINNING :** 
