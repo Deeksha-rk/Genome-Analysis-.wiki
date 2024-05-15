@@ -86,11 +86,12 @@ parameters, and why?
 
 The threshold I chose for leading : 20 , trailing : 20 because it makes sure that there are only high-quality bases are kept at the start and at the end which is important for the alignment.Sliding window threshold is 4:15 which means that the quality is any 4 segment of read must be 15 or else the trimming occurs from the leftmost base.
 
-**METAGENOME ASSEMBLY:**
-This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
+
 
 
 ## **2.GENOME AND METAGENOME ASSEMBLY**
+
+**MEGAHIT:**This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
 
 11. What does it mean to assemble genomic reads and what should the output be?
 
@@ -134,7 +135,7 @@ It might contain other letters such as N ( ambiguous base) which represents regi
 
 ## **3.ASSEMBLY EVALUATION:** 
 
-METAQUAST : This is an assessment tool for the assemblies , this gives an insight about the metagenome assembly as well as the number of contigs.This works well with multiple assemblies.
+**METAQUAST:** This is an assessment tool for the assemblies , this gives an insight about the metagenome assembly as well as the number of contigs.This works well with multiple assemblies.
 We do this to check the quality of the assembly like the length of largest contig and calculate the statistics like N50 and L50.
 
 
@@ -221,7 +222,7 @@ Prokka analysis not only identifies a large number of contigs but also functiona
 
 ## **7.PHYLOGENETIC PLACEMENT:** 
 
-PHYLOPHLAN : This tool is used to construct the phylogentic tress based on the whole genome data.It helps to understand the evolutionary relationships of closely related species.
+**PHYLOPHLAN:** This tool is used to construct the phylogentic tress based on the whole genome data.It helps to understand the evolutionary relationships of closely related species.
 
 38. How precise are the taxonomic IDs you got?
 Some bins are classified at high taxonomic levels - bacteria or broad category such as Proteobacteria AND Actinobacteria.But this lacks to give information about the low level classification such as species and genus.Some bins do not exactly match any species genome bin in the database, this reflects a limitation in the precision of taxonomic ID's due to incomplete or absence in the database.
@@ -239,7 +240,7 @@ This result is more accurate than CheckM but lacks precision.If it leads to inco
 
 ## **8.MAPPING :**
 
-BWAMAPPING : Tool used for mapping RNA sequence to the genome for understanding the expression of the genes.
+**BWAMAPPING:** Tool used for mapping RNA sequence to the genome for understanding the expression of the genes.
 
 39. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?
 
@@ -266,7 +267,7 @@ Differences in the transcription activity of bins can explain the variations in 
 
 ## **9.READ COUNTING :** 
 
-HTSEQ : This is used to know how many reads are mapped to the genes.
+**HTSEQ:** This is used to know how many reads are mapped to the genes.
 
 49. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
