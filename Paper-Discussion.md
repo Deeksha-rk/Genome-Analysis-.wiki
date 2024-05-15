@@ -140,10 +140,14 @@ Interpretation : in this paper HTSeq was used to analyse the RNA -Seq data , the
 
 
 
-Conclusion : The key genes which are responsible for adaptations in the hypoxic conditions are the SAR406(expresses genes for nitrate reduction and reduction to ammonia) and SAR202(expression related to nitrate and reduction in nitrate oxide) clade.MGII(Marine Group ii of Eukarchaeota ) this can adapt to hypoxic environment because of the nitrogen cycling which do not need oxygen.
+***
+
+**Conclusion :** The key genes which are responsible for adaptations in the hypoxic conditions are the SAR406(expresses genes for nitrate reduction and reduction to ammonia) and SAR202(expression related to nitrate and reduction in nitrate oxide) clade.MGII(Marine Group ii of Eukarchaeota ) this can adapt to hypoxic environment because of the nitrogen cycling which do not need oxygen.
 
 
 
+
+***
 
 # **REFRENCES:** 
 1.[FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
