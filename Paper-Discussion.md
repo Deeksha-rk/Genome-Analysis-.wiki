@@ -90,7 +90,7 @@ The threshold I chose for leading : 20 , trailing : 20 because it makes sure tha
 This is a process of reconstruction of the genomic sequence of multiple microbial species present in a complex environment.In this paper it is DNA assembly. The forward and the reverse strand have to aligned to get a whole genome.This process is used to assemble the read quality to contigs.
 
 
-**## 2._GENOME AND METAGENOME ASSEMBLY_**
+## **2.GENOME AND METAGENOME ASSEMBLY**
 
 11. What does it mean to assemble genomic reads and what should the output be?
 
@@ -237,7 +237,7 @@ This result is more accurate than CheckM but lacks precision.If it leads to inco
 <img width="722" alt="image" src="https://github.com/Deeksha-rk/Genome-Analysis-/assets/55059432/505ed34f-ee78-43ec-8c76-980fdcac2cf7">
 
 
-## **8.MAPPING : **
+## **8.MAPPING :**
 
 BWAMAPPING : Tool used for mapping RNA sequence to the genome for understanding the expression of the genes.
 
